@@ -2,76 +2,11 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trileaf 三叶集 · 每日三件事</title>
-  <meta name="description" content="Trileaf 三叶集是一款离线可用的 Android 专注应用。每天选出三件重要的事，专注计时，回顾每一天。">
-  <link rel="stylesheet" href="style.css">
+  <title>Trileaf · 页面已迁移</title>
+  <link rel="canonical" href="https://www.jindantong.com/apps/trileaf/">
+  <meta http-equiv="refresh" content="0; url=/apps/trileaf/">
 </head>
 <body>
-  <header>
-    <a class="brand" href="./">
-      <svg width="30" height="30" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
-        <path d="M5 25C-2 8 12 2 30 3c1 16-4 29-22 25 3-7 8-12 15-18C14 14 9 18 5 25Z"/>
-      </svg>
-      Trileaf
-    </a>
-    <a href="privacy.html">隐私政策</a>
-  </header>
-  <main>
-    <section class="hero">
-      <div>
-        <small>三叶集　/　ANDROID 8.0+</small>
-        <h1>每天，最多三件事。<br>一次，专注一件。</h1>
-        <p>给今天留三个位置。选好最重要的事，开始计时，做完就安心收工。</p>
-        <p>无需注册，离线也能用。</p>
-      </div>
-      <div class="preview" aria-label="功能示例">
-        <div aria-live="polite">
-          <div class="panel">
-            <h2>今天</h2>
-            <div class="task"><span>01</span> 整理访谈笔记 <b>✓</b></div>
-            <div class="task active"><span>02</span> 写完第一章 <b>18:42</b></div>
-            <div class="task"><span>03</span> 去河边散步 <b>○</b></div>
-          </div>
-          <div class="panel timer" hidden>
-            <h2>写完第一章</h2>
-            <strong>18:42</strong>
-            <p>本次 18 分钟 · 今日 43 分钟</p>
-          </div>
-          <div class="panel" hidden>
-            <h2>今日专注 73 分钟</h2>
-            <div class="task">✓　整理访谈笔记 <b>25 分</b></div>
-            <div class="task">✓　写完第一章 <b>28 分</b></div>
-            <div class="task">✓　去河边散步 <b>20 分</b></div>
-          </div>
-        </div>
-        <nav aria-label="切换功能示例" hidden>
-          <button aria-pressed="true">计划</button>
-          <button aria-pressed="false">专注</button>
-          <button aria-pressed="false">回顾</button>
-        </nav>
-      </div>
-    </section>
-    <div class="features">
-      <section><small>01</small><h2>排好先后</h2><p>写下任务和想做它的理由。长按拖动就能调整顺序，也可以提前安排未来几天。</p></section>
-      <section><small>02</small><h2>让时间往前走</h2><p>全屏正计时，从零开始累积。中途有事就暂停，回来再继续。</p></section>
-      <section><small>03</small><h2>回看一天</h2><p>翻到过去的日期，看看完成了什么、用了多久。还有想继续的事，可以移到今天。</p></section>
-    </div>
-  </main>
-  <footer><span>Trileaf · 三叶集</span><a href="mailto:j.dantong@gmail.com">联系开发者</a></footer>
-  <script>
-    const nav = document.querySelector('nav')
-    const panels = document.querySelectorAll('.panel')
-    const buttons = nav.querySelectorAll('button')
-    buttons.forEach((button, selected) => {
-      button.addEventListener('click', () => {
-        panels.forEach((panel, i) => {
-          panel.hidden = i !== selected
-          buttons[i].setAttribute('aria-pressed', String(i === selected))
-        })
-      })
-    })
-    nav.hidden = false
-  </script>
+  <a href="/apps/trileaf/">前往 Trileaf 新页面</a>
 </body>
 </html>
