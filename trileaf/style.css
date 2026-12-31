@@ -1,0 +1,77 @@
+* { box-sizing: border-box }
+body {
+  margin: auto;
+  width: min(1120px, 89%);
+  color: #193d39;
+  background: #f6faf8;
+  font: 16px/1.85 system-ui, sans-serif;
+}
+a { color: #00554e; text-underline-offset: .25em }
+a:hover { color: #9e4127 }
+header, footer, .brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+header, footer { padding: 24px 0; font-size: 14px }
+.brand { font: bold 26px Georgia, serif; text-decoration: none }
+footer { border-top: 1px solid #d4e4de; flex-wrap: wrap; color: #506761 }
+h1, h2 { font-family: Georgia, "Songti SC", serif; color: #00554e; line-height: 1.35 }
+h1 { font-size: clamp(36px, 5vw, 64px); margin: 20px 0 }
+small { color: #9e4127; font: 600 13px system-ui; letter-spacing: .12em }
+p { color: #47605b; margin: 10px 0 }
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6%;
+  padding: 6vh 0 10vh;
+}
+.hero p { max-width: 24em; font-size: 18px }
+.preview {
+  background: #deeee7;
+  padding: clamp(24px, 4vw, 56px);
+  border-radius: 36px;
+  text-align: center;
+}
+.panel { min-height: 286px; text-align: left }
+.panel h2 { margin: 0 0 20px; font-size: 28px }
+.task {
+  background: white;
+  border-radius: 18px;
+  margin: 10px 0;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.task span { font: 14px monospace; opacity: .8 }
+.task b { margin-left: auto; font: 16px monospace }
+.active { background: #00554e; color: white }
+.timer { text-align: center; padding-top: 32px }
+.timer strong { display: block; font: 500 clamp(42px, 6vw, 76px) monospace; color: #00554e }
+nav:not([hidden]) { display: flex; justify-content: center; gap: 4px }
+button {
+  color: #00554e;
+  background: transparent;
+  font: 600 15px system-ui;
+  cursor: pointer;
+  border: none;
+  border-radius: 24px;
+  padding: 10px 18px;
+}
+button[aria-pressed=true] { background: white }
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6%; margin-bottom: 64px }
+.features h2 { margin: 8px 0; font-size: 23px }
+article { max-width: 680px; margin: 5vh auto 10vh; overflow-wrap: anywhere }
+article h1 { font-size: 42px }
+article h2 { margin: 36px 0 8px; font-size: 22px }
+@media (max-width: 760px) {
+  .hero, .features { grid-template-columns: 1fr; gap: 28px }
+  .hero { padding: 24px 0 48px }
+  .hero p { font-size: 16px }
+  .task { gap: 8px; font-size: 14px; padding: 16px 12px }
+  button { padding: 10px 14px }
+  .preview { padding: 24px 16px }
+}
