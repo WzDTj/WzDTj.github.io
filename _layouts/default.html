@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -8,13 +8,13 @@
         <title>{{ page.title }}</title>
 
         <link rel="stylesheet" href="/assets/main.css">
-        <link rel="canonical" href="http://localhost:4000/">
-        <link rel="alternate" type="application/rss+xml" title="Your awesome title" href="/feed.xml">
+        <link rel="canonical" href="{{ page.url | absolute_url }}">
+        <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="/feed.xml">
     </head>
     <body>
         <header class="site-header" role="banner">
             <div class="wrapper">
-                <a class="site-title" href="/">{{ site.title }}</a>
+                <a class="site-title" href="/ariticles/">{{ site.title }}</a>
 
                 <nav class="site-nav">
                     <span class="menu-icon">

@@ -3,7 +3,8 @@ email: j.dantong@gmail.com
 description: >
   讲讲人生，谈谈明天。
 baseurl: ""
-url: "dantong.info"
+url: "https://www.jindantong.com"
+permalink: /ariticles/:year/:month/:day/:title.html
 github_username: WzDTj
 
 # Blog Settings
